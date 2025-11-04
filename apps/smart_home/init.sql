@@ -1,10 +1,5 @@
--- Create the database if it doesn't exist
-CREATE DATABASE smarthome;
-
--- Connect to the database
-\c smarthome;
-
 -- Create the sensors table
+-- Note: Database 'smarthome' is already created via POSTGRES_DB environment variable
 CREATE TABLE IF NOT EXISTS sensors (
     id SERIAL PRIMARY KEY,
     name VARCHAR(100) NOT NULL,
